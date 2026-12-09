@@ -1,0 +1,48 @@
+name: 🧪 Spike
+description: Mener une investigation time-boxée pour répondre à une question ou lever un doute, sans alimenter le ticket parent en commentaires.
+title: "🧪 [SPIKE] - <question>"
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question à trancher
+      description: Énoncer la question précise que ce spike doit résoudre et lier le ticket parent.
+      placeholder: « Peut-on ... ? » — parent #...
+    validations:
+      required: true
+
+  - type: textarea
+    id: demands
+    attributes:
+      label: Exigences
+      description: Lister les exigences que la solution devra satisfaire quel que soit le résultat du spike.
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Protocole
+      description: Indiquer comment la question est testée (mesure, ensemble de candidats, durée du time-box).
+      placeholder: Mesurer ..., comparer ..., time-box de ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Résultat et apprentissages
+      description: Consigner la réponse à la question et les observations exploitables.
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Références
+      description: Tickets, PR, discussions ou documents associés — tout ce qui donne du contexte. Laisser vide si aucun.
+      placeholder: https://github.com/...
+    validations:
+      required: false
