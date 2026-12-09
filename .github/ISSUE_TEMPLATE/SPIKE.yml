@@ -31,14 +31,6 @@ body:
       required: true
 
   - type: textarea
-    id: outcome
-    attributes:
-      label: Résultat et apprentissages
-      description: Consigner la réponse à la question et les observations exploitables.
-    validations:
-      required: true
-
-  - type: textarea
     id: references
     attributes:
       label: Références
