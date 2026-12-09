@@ -1,4 +1,8 @@
-# Configs release-please de référence
+# Configs release-please — pattern par repo
+
+Les configs release-please ne sont PAS héritées du dépôt `.github` de l'organisation. Elles doivent être copiées dans le `.github/` de chaque repo concerné.
+
+## Fichiers source (depuis console)
 
 | Fichier | Usage |
 |---|---|
@@ -8,6 +12,12 @@
 | `prerelease-please-config.json` | RC (prerelease-type: rc) |
 | `prerelease-please-manifest.json` | Version RC |
 
-Pattern commun (release-type node) : voir `.github/release-please-config.json`
+## Adoption dans un repo
 
-Repos concernés : console (référence), console-plugin-gravitee, console-plugin-kibana, pod-explorer
+1. Copier les fichiers depuis `cloud-pi-native/console/.github/`
+2. Adapter la version initiale dans le manifest
+3. Créer le workflow `job-release-please.yml` (voir console)
+
+## Repos concernés
+
+console (référence), console-plugin-gravitee, console-plugin-kibana, pod-explorer
