@@ -1,5 +1,5 @@
 name: 🧪 Spike
-description: Mener une investigation time-boxée pour répondre à une question ou lever un doute, sans alimenter le ticket parent en commentaires.
+description: Mener une investigation time-boxée pour répondre à une question. Le résultat et les apprentissages se consignent en commentaire du ticket.
 title: "🧪 [SPIKE] - <question>"
 labels: [question]
 body:
