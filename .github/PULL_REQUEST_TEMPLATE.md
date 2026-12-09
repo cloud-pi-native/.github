@@ -1,21 +1,15 @@
-## Issues liées
+## Pourquoi
 
-Issues numéro: 
+<!-- Pour toute personne intéressée par le projet : pourquoi ce changement est-il utile et qui concerne-t-il ? Consulter la documentation officielle pour employer les termes du projet : https://cloud-pi-native.fr/ -->
 
----------
+## Quoi
 
-<!-- Ne soumettez pas de mises à jour des dépendances à moins qu'elles ne corrigent un problème. -->
+<!-- Expliquer simplement ce qui change et les limites importantes. Garder les détails de réalisation dans le code et sa documentation. -->
 
-<!-- Veuillez essayer de limiter votre Pull Request à un seul type (correction de bogue, fonctionnalité, etc.). Soumettez plusieurs PRs si nécessaire. -->
+## Vérification
 
-## Quel est le comportement actuel ?
-<!-- Veuillez décrire le comportement actuel que vous modifiez. -->
+<!-- Résumer les vérifications et leurs résultats, en précisant les contrôles importants non réalisés. Pas de liste de commandes ni de nombres de tests : conserver les preuves détaillées utiles dans un commentaire séparé ou renvoyer vers une preuve existante. -->
 
-## Quel est le nouveau comportement ?
-<!-- Veuillez décrire le comportement ou les changements apportés par cette PR. -->
+## Références
 
-## Cette PR introduit-elle un breaking change ?
-<!-- Si un breaking change est introduit, veuillez décrire ci-dessous l'impact et la procédure de migration pour les applications existantes. -->
-
-## Autres informations
-<!-- Toute autre information importante pour la PR, telle que des captures d'écran montrant l'aspect du composant avant et après la modification. -->
+<!-- URLs complètes des issues, MRs ou documents associés. -->

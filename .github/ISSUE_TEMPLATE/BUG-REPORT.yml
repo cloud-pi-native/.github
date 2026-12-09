@@ -1,98 +1,60 @@
-name: "🐛 Rapport de bug"
-description: Créer un ticket pour un bug.
-title: "🐛 [BUG] - <title>"
-labels: ["bug"]
+name: 🐛 Rapport de bug
+description: Signaler un comportement qui ne correspond pas à ce qui est attendu.
+labels: [bug]
 body:
   - type: textarea
     id: description
     attributes:
-      label: "Description"
-      description: Veuillez saisir une description explicite de votre problème.
-      placeholder: Description courte et explicite de votre incident...
+      label: Description
+      description: Décrivez le comportement constaté.
+      placeholder: Le produit a...
     validations:
       required: true
 
   - type: textarea
-    id: reprod
+    id: reproduction
     attributes:
-      label: "Etapes de reproduction"
-      description: Veuillez saisir une description explicite pour reproduire votre problème.
-      value: |
-        1. Aller à '...'
-        2. Cliquer sur '....'
-        3. Scroller jusqu'à '....'
-        4. Voir l'erreur
-      render: bash
+      label: Étapes de reproduction
+      description: Décrivez les étapes permettant de constater le problème.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
     validations:
       required: true
 
   - type: textarea
-    id: screenshot
+    id: expected_behavior
     attributes:
-      label: "Captures d'écran"
-      description: Si nécessaire, ajoutez des captures d'écran pour expliquer votre problème.
-      value: |
-        ![DESCRIPTION](LINK.png)
-      render: bash
+      label: Comportement attendu
+      description: Décrivez ce qui devait se produire et indiquez la documentation ou toute autre référence pertinente.
+      placeholder: Selon https://..., le produit devrait...
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: logs
     attributes:
-      label: "Logs"
-      description: Veuillez copier/coller tous les logs pertinents. Ces données seront automatiquement formatées en code.
+      label: Logs ou journal
+      description: Ajoutez les logs, captures, liens ou tout autre élément utile si vous en avez.
+      placeholder: Log, capture ou lien...
     validations:
       required: false
 
-  - type: dropdown
-    id: browsers
+  - type: textarea
+    id: environment
     attributes:
-      label: "Navigateurs"
-      description: Quels sont les navigateurs sur lesquels vous constatez le problème ?
-      multiple: true
-      options:
-        - Firefox
-        - Chrome
-        - Chromium
-        - Brave
-        - Safari
-        - Microsoft Edge
-        - Opera
+      label: Environnement
+      description: Indiquez la version, le navigateur ou l'environnement concerné si utile.
+      placeholder: Version, navigateur, environnement...
     validations:
       required: false
 
-  - type: dropdown
-    id: os
+  - type: textarea
+    id: references
     attributes:
-      label: "OS"
-      description: Quels sont les systèmes d'exploitation sur lesquels vous constatez le problème ?
-      multiple: true
-      options:
-        - Windows
-        - Linux
-        - Mac
+      label: Références
+      description: Tickets, PR, discussions ou documents associés — tout ce qui donne du contexte. Laisser vide si aucun.
+      placeholder: https://github.com/...
     validations:
       required: false
-
-  - type: input
-    id: affected-versions
-    attributes:
-      label: Version de la console impactée
-      description: Quelle version de la console est impactée par le bug ?
-      placeholder: "v1.2.3"
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: dod
-    attributes:
-      label: "Définition du fini"
-      description: Cochez les différents élément de la Definition Of Done.
-      options:
-        - label: Le correctif est terminé
-          required: false
-        - label: Les tests liés à ce correctif ont été ajoutés
-          required: false
-        - label: La communication avec les autres équipes impliquées par ce correctif a été faite
-          required: false
