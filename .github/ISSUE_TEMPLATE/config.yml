@@ -2,10 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: 📚 Documentation
     url: https://cloud-pi-native.fr
-    about: Cet outil de suivi des problèmes n'est pas destiné aux problèmes de documentation. Veuillez ouvrir un ticket sur le dépôt de documentation.
-  - name: 🚀 Déploiement
-    url: https://github.com/cloud-pi-native/socle
-    about: Cet outil de suivi des problèmes n'est pas destiné aux problèmes de déploiement de la plateforme. Veuillez ouvrir un ticket sur le dépôt de socle.
-  - name: 🖥️ Console
-    url: https://github.com/cloud-pi-native/console
-    about: Cet outil de suivi des problèmes n'est pas destiné aux problèmes de la console. Veuillez ouvrir un ticket sur le dépôt de la console.
+    about: Consultez la documentation officielle avant d'ouvrir un ticket.
