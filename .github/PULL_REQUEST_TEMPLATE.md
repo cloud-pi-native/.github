@@ -8,7 +8,9 @@
 
 ## Vérification
 
-<!-- Résumer les vérifications et leurs résultats, en précisant les contrôles importants non réalisés. Pas de liste de commandes ni de nombres de tests : conserver les preuves détaillées utiles dans un commentaire séparé ou renvoyer vers une preuve existante. -->
+- [ ] Les tests unitaires passent
+- [ ] Le lint, le format et les types sont propres
+- [ ] Le parcours décrit dans `Quoi` a été vérifié à la main
 
 ## Références
 
